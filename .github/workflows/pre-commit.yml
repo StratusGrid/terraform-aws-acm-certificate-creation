@@ -5,4 +5,4 @@ on:
 
 jobs:
   build:
-    uses: StratusGrid/workflow-config/.github/workflows/pre-commit.yml@main
+    uses: StratusGrid/workflow-config/.github/workflows/pre-commit.yml@96bae3cb806293bc8ea3aeefd7bc8d4a7c94e03b # main
